@@ -1,7 +1,7 @@
 # ============================================================
-# .markdownlint-cli2.yaml (ALL-REPOS)
+# .markdownlint-cli2.yaml (ALL-PY-SRC REPOS)
 # ============================================================
-# Updated: 2026-06-27
+# Updated: 2026-12-06
 #
 # WHY: Check authored Markdown while ignoring generated output,
 # dependency directories, virtual environments, caches, and build artifacts.
@@ -11,13 +11,17 @@
 # Run with:
 # npx markdownlint-cli2 --fix
 
-# === Authored Markdown inputs ===
+
+# ============================================================
+# === INPUT GLOBS ===
+# ============================================================
 
 globs:
   - "**/*.md"
 
-# === Generated, dependency, cache, and non-source ignores ===
-
+# ============================================================
+# === IGNORES ===
+# ============================================================
 ignores:
   # WHY: Virtual environments and dependency trees are not authored Markdown.
   - ".venv/**"
@@ -58,8 +62,9 @@ ignores:
   - "**/CODEOWNERS"
   - "**/.github/CODEOWNERS"
 
-# === Markdown lint defaults ===
-
+# ============================================================
+# === CONFIG ===
+# ============================================================
 config:
   default: true # WHY: Enable default Markdown rules as the project baseline.
 
@@ -78,3 +83,18 @@ config:
   # === Inline HTML ===
 
   MD033: false # WHY: Markdown allows raw HTML; docs may need embeds, details, video, images, and custom layout.
+
+# ============================================================
+# === OVERRIDES (FILE-SPECIFIC)===
+# ============================================================
+
+overrides:
+  # WHY: GitHub templates are Markdown fragments, not standalone documents.
+  - filter:
+      - "**/PULL_REQUEST_TEMPLATE.md"
+      - "**/pull_request_template.md"
+      - "**/PULL_REQUEST_TEMPLATE/**/*.md"
+      - "**/ISSUE_TEMPLATE/**/*.md"
+    combine: merge
+    config:
+      MD041: false
