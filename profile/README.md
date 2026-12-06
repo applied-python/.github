@@ -5,11 +5,11 @@ src="https://raw.githubusercontent.com/applied-python/.github/main/docs/images/a
 alt="Applied Python: network lines with points of light moving along them"
 width="100%">
 
-> Python for real work: professional tools and projects, one clear step at a time.
+> Applied Python: professional tools and projects, one step at a time.
 
 Applied Python is for working professionals who want to use Python
 for analytics and everyday work.
-From the first day, you use the same tools professionals use:
+Use the tools professionals use:
 Git, GitHub, VS Code, and uv.
 
 ## Start Here

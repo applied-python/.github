@@ -61,6 +61,6 @@
 
     <text x="64" y="128" fill="#6ee7b7" font-size="18" font-weight="600" letter-spacing="1.5">APPLIED PYTHON</text>
     <text x="62" y="186" fill="#ffffff" font-size="50" font-weight="700" letter-spacing="-0.5">Python for real work.</text>
-    <text x="64" y="230" fill="rgba(255,255,255,0.72)" font-size="21">Professional tools and projects, one clear step at a time.</text>
+    <text x="64" y="230" fill="rgba(255,255,255,0.72)" font-size="21">Professional tools and projects, one step at a time.</text>
   </g>
 </svg>
