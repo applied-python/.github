@@ -20,6 +20,19 @@ Once per computer.
 
 Source: [applied-python/setup](https://github.com/applied-python/setup)
 
+## EPIC Workflows
+
+**[Explore. Perform. Implement. Communicate.](https://applied-python.github.io/epic/)**
+
+Four reusable workflows for professional Python projects:
+
+- **Explore** an existing project.
+- **Perform** a first technical modification.
+- **Implement** a custom project.
+- **Communicate** results professionally.
+
+Source: [applied-python/epic](https://github.com/applied-python/epic)
+
 ## How Projects Work
 
 Every project follows the same layout and the same commands,
