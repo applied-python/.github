@@ -20,7 +20,7 @@ the org that doesn't provide its own.
 
 - `profile/README.md` - public landing page shown at `github.com/applied-python`
 - `docs/images/` - org avatar and profile banner
-- `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY-POLICY.md` - org-wide community health defaults
+- `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md` - org-wide community health defaults
 - `.github/dependabot.yml` - org default Dependabot configuration
 - baseline config (`.editorconfig`, `.gitattributes`, `.gitignore`, linting)
 

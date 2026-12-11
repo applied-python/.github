@@ -22,7 +22,7 @@ Source: [applied-python/setup](https://github.com/applied-python/setup)
 
 ## EPIC Workflows
 
-**[Explore. Perform. Implement. Communicate.](https://applied-python.github.io/epic/)**
+**[Explore an existing project, perform a first modification, implement your custom project, and communicate results professionally.](https://applied-python.github.io/epic/)**
 
 Four reusable workflows for professional Python projects:
 

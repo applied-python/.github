@@ -2,10 +2,6 @@
 
 Thank you for your interest in contributing.
 
-This organization provides clear, reliable resources
-for working professionals using Python for analytics and everyday work.
-Contributions that make a step clearer or more reliable are especially welcome.
-
 ## Ways to Contribute
 
 - **Report a problem.** If an instruction did not work,
